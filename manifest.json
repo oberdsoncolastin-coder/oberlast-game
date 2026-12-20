@@ -1,5 +1,4 @@
 {
-  "id": "obelast-game",
   "name": "OBELAST GAME",
   "short_name": "OBELAST",
   "description": "Jeu de réflexe et de précision en 100 parties sur 30 secondes.",
@@ -7,10 +6,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "rgb(7, 11, 25)",
-  "theme_color": "rgb(7, 11, 25)",
-  "dir": "auto",
-  "lang": "fr",
+  "background_color": "#070b19",
+  "theme_color": "#070b19",
   "icons": [
     {
       "src": "icon-192.png",
@@ -24,14 +21,5 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ],
-  "share_target": {
-    "action": "/share-receiver",
-    "method": "GET",
-    "params": {
-      "title": "title",
-      "text": "text",
-      "url": "url"
-    }
-  }
+  ]
 }
